@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文深度阅读"
+  short_description: "深入拆解论文动机、方法和结果，并以具体数值完整推演核心流程"
+  default_prompt: "使用 $paper-deep-reader 深入解读这篇论文，并给出带具体数值的完整方法示例。"
